@@ -28,6 +28,7 @@ A curated list of awesome German language resources.
 * [Deutsche Welle](http://www.dw.com/en/learn-german/s-2469)
 * [Lingolía](https://deutsch.lingolia.com/en/)
 * [duolingo](https://en.duolingo.com/course/de/en/Learn-German-Online)
+* [LeseLaut](https://leselaut.com/) - Free A1–C1 German stories, grammar lessons, case cheat sheets, podcasts, and CEFR vocabulary lists
 
 ## E-Books
 * [Amazon Kindle eBooks](http://www.amazon.de/ebooks-kindle-buecher/b/ref=nav_shopall_kbo4?ie=UTF8&node=530886031)
